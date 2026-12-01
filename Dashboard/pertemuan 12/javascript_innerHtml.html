@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="hello"></p>
+    <p id="nama"></p>
+     <p id="ucapan"></p>
+</body>
+<script>
+    let hello = document.getElementById("hello");
+    hello.innerHTML = "Hello";
+    hello.innerHTML = "Haii";
+
+    let nama = document.getElementById("nama");
+    nama.innerHTML = "Wadiah";
+    
+    let ucapan = document.getElementById("ucapan");
+
+    let jam = new Date().getHours();
+   
+   if (jam >=6 && jam < 11){
+   ucapan.innerHTML = "Selamat Pagi";
+   } else if (jam >=11 && jam < 15) {
+    ucapan.innerHTML = "Selamat Siang";
+   } else if (jam >=15 && jam < 18) {
+    ucapan.innerHTML = "Selamat Sore";
+   } else if (jam >=18 && jam < 23) {
+    ucapan.innerHTML = "Selamat Malam";
+   }
+   
+</script>
+</html>
